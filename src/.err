@@ -1,0 +1,8 @@
+In file included from Point.cpp:2:
+../include/Point.h:8:67: warning: friend declaration 'std::istream& operator>>(std::istream&, Point<T>&)' declares a non-template function [-Wnon-template-friend]
+    8 |         friend std::istream& operator>>(std::istream& in, Point& p);
+      |                                                                   ^
+../include/Point.h:8:67: note: (if this is not what you intended, make sure the function template has already been declared and add '<>' after the function name here)
+../include/Point.h:9:74: warning: friend declaration 'std::ostream& operator<<(std::ostream&, const Point<T>&)' declares a non-template function [-Wnon-template-friend]
+    9 |         friend std::ostream& operator<<(std::ostream& out, const Point& p);
+      |                                                                          ^

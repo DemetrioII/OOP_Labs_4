@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmy_project_lib.a CMakeFiles/my_project_lib.dir/src/Array.cpp.o CMakeFiles/my_project_lib.dir/src/Point.cpp.o CMakeFiles/my_project_lib.dir/src/Figure.cpp.o CMakeFiles/my_project_lib.dir/src/Square.cpp.o CMakeFiles/my_project_lib.dir/src/Octangle.cpp.o CMakeFiles/my_project_lib.dir/src/Triangle.cpp.o
+/usr/bin/ranlib libmy_project_lib.a

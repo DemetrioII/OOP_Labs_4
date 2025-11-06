@@ -1,0 +1,111 @@
+In file included from include/Figure.h:4,
+                 from include/Octangle.h:1,
+                 from main.cpp:2:
+include/Point.h:10:9: error: redefinition of 'template<class T> concept scalar'
+   10 | concept scalar = std::is_scalar_v<T>;
+      |         ^~~~~~
+In file included from include/Figure.h:4:
+include/Point.h:10:9: note: 'template<class T> concept scalar' previously declared here
+   10 | concept scalar = std::is_scalar_v<T>;
+      |         ^~~~~~
+include/Point.h:13:7: error: redefinition of 'class Point<T>'
+   13 | class Point {
+      |       ^~~~~
+include/Point.h:13:7: note: previous definition of 'class Point<T>'
+   13 | class Point {
+      |       ^~~~~
+include/Point.h:54:1: error: redefinition of 'Point<T>::Point()'
+   54 | Point<T>::Point() : x(0), y(0) {}
+      | ^~~~~~~~
+include/Point.h:47:8: note: 'Point<T>::Point()' previously declared here
+   47 |         T get_x() { return x; }
+      | ^       ~~~~~~~
+include/Point.h:57:15: error: redefinition of 'template<class T> std::istream& operator>>(std::istream&, Point<T>&)'
+   57 | std::istream& operator>>(std::istream& in, Point<T>& p) {
+      |               ^~~~~~~~
+include/Point.h:50:22: note: 'template<class T> std::istream& operator>>(std::istream&, Point<T>&)' previously declared here
+   50 |         ~Point() = default;
+      |                      ^~~~~~  
+include/Point.h:64:15: error: redefinition of 'template<class T> std::ostream& operator<<(std::ostream&, const Point<T>&)'
+   64 | std::ostream& operator<<(std::ostream& out, const Point<T>& p) {
+      |               ^~~~~~~~
+include/Point.h:57:15: note: 'template<class T> std::ostream& operator<<(std::ostream&, const Point<T>&)' previously declared here
+   57 | std::istream& operator>>(std::istream& in, Point<T>& p) {
+      |               ^~~~~~~~
+include/Point.h:71:1: error: redefinition of 'Point<T>::Point(const Point<T>&)'
+   71 | Point<T>::Point(const Point<T>& p) {
+      | ^~~~~~~~
+include/Point.h:64:1: note: 'Point<T>::Point(const Point<T>&)' previously declared here
+   64 | std::ostream& operator<<(std::ostream& out, const Point<T>& p) {
+      | ^~~~~~~~
+include/Point.h:77:1: error: redefinition of 'Point<T>::Point(Point<T>&&)'
+   77 | Point<T>::Point(Point<T>&& p) {
+      | ^~~~~~~~
+include/Point.h:70:1: note: 'Point<T>::Point(Point<T>&&)' previously declared here
+   70 | template<scalar T>
+      | ^~~~~~~~
+include/Point.h:83:11: error: redefinition of 'Point<T>& Point<T>::operator=(const Point<T>&)'
+   83 | Point<T>& Point<T>::operator=(const Point<T>& p) {
+      |           ^~~~~~~~
+include/Point.h:76:11: note: 'Point<T>& Point<T>::operator=(const Point<T>&)' previously declared here
+   76 | template<scalar T>
+      |           ^~~~~~~~
+include/Point.h:92:11: error: redefinition of 'Point<T>& Point<T>::operator=(Point<T>&&)'
+   92 | Point<T>& Point<T>::operator=(Point&& p) {
+      |           ^~~~~~~~
+include/Point.h:85:25: note: 'Point<T>& Point<T>::operator=(Point<T>&&)' previously declared here
+   85 |                 x = p.x;
+      |                         ^       
+include/Figure.h:8:7: error: redefinition of 'class Figure<T>'
+    8 | class Figure {
+      |       ^~~~~~
+include/Figure.h:8:7: note: previous definition of 'class Figure<T>'
+    8 | class Figure {
+      |       ^~~~~~
+include/Figure.h:47:1: error: redefinition of 'Figure<T>::Figure()'
+   47 | Figure<T>::Figure() {}
+      | ^~~~~~~~~
+include/Figure.h:47:1: note: 'Figure<T>::Figure()' previously declared here
+   47 | Figure<T>::Figure() {}
+      | ^~~~~~~~~
+include/Figure.h:50:1: error: redefinition of 'Figure<T>::Figure(int, std::initializer_list<Point<T> >)'
+   50 | Figure<T>::Figure(int _n, std::initializer_list<Point<T>> list) {
+      | ^~~~~~~~~
+include/Figure.h:50:1: note: 'Figure<T>::Figure(int, std::initializer_list<Point<T> >)' previously declared here
+   50 | Figure<T>::Figure(int _n, std::initializer_list<Point<T>> list) {
+      | ^~~~~~~~~
+include/Figure.h:57:1: error: redefinition of 'Figure<T>::Figure(int)'
+   57 | Figure<T>::Figure(int _n) {
+      | ^~~~~~~~~
+include/Figure.h:57:1: note: 'Figure<T>::Figure(int)' previously declared here
+   57 | Figure<T>::Figure(int _n) {
+      | ^~~~~~~~~
+include/Figure.h:63:1: error: redefinition of 'Figure<T>::Figure(const Figure<T>&)'
+   63 | Figure<T>::Figure(const Figure<T>& figure) : n(figure.n), points(std::make_unique<Point<T>[]>(n)) {
+      | ^~~~~~~~~
+include/Figure.h:63:1: note: 'Figure<T>::Figure(const Figure<T>&)' previously declared here
+   63 | Figure<T>::Figure(const Figure<T>& figure) : n(figure.n), points(std::make_unique<Point<T>[]>(n)) {
+      | ^~~~~~~~~
+include/Figure.h:68:1: error: redefinition of 'Figure<T>::Figure(Figure<T>&&)'
+   68 | Figure<T>::Figure(Figure&& figure) noexcept {
+      | ^~~~~~~~~
+include/Figure.h:68:1: note: 'Figure<T>::Figure(Figure<T>&&)' previously declared here
+   68 | Figure<T>::Figure(Figure&& figure) noexcept {
+      | ^~~~~~~~~
+include/Figure.h:74:12: error: redefinition of 'Figure<T>& Figure<T>::operator=(const Figure<T>&)'
+   74 | Figure<T>& Figure<T>::operator=(const Figure<T>& other) {
+      |            ^~~~~~~~~
+include/Figure.h:74:12: note: 'Figure<T>& Figure<T>::operator=(const Figure<T>&)' previously declared here
+   74 | Figure<T>& Figure<T>::operator=(const Figure<T>& other) {
+      |            ^~~~~~~~~
+include/Figure.h:87:12: error: redefinition of 'Figure<T>& Figure<T>::operator=(Figure<T>&&)'
+   87 | Figure<T>& Figure<T>::operator=(Figure<T>&& other) noexcept {
+      |            ^~~~~~~~~
+include/Figure.h:87:12: note: 'Figure<T>& Figure<T>::operator=(Figure<T>&&)' previously declared here
+   87 | Figure<T>& Figure<T>::operator=(Figure<T>&& other) noexcept {
+      |            ^~~~~~~~~
+main.cpp: In instantiation of 'double sumS(Array<std::shared_ptr<Figure<T> > >&) [with T = double]':
+main.cpp:33:19:   required from here
+main.cpp:12:27: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+   12 |         for (int i = 0; i < figures.getSize(); ++i) {
+      |                         ~~^~~~~~~~~~~~~~~~~~~
